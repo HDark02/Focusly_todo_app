@@ -62,14 +62,14 @@ class Todo(MDApp):
             # Chemin du dossier ou fichier destination
             dossier_destination = f"/storage/emulated/0/Android/data/Focusly_app/{data_base}"
 
-            copier_fichier(fichier_source, dossier_destination)
+            copier_fichier(dossier_destination, fichier_source)
 
             # Chemin du fichier source2
             fichier_source1 = f"/storage/emulated/0/Android/data/com.productivity.focusly_app/files/{data_base1}"
             # Chemin du dossier ou fichier destination
             dossier_destination2 = f"/storage/emulated/0/Android/data/Focusly_app/{data_base1}"
 
-            copier_fichier(fichier_source1, dossier_destination2)
+            copier_fichier(dossier_destination2, fichier_source1)
         except:
             pass
         screen_manager.get_screen("gestion_des_vente_home").navig.acceuil_id.tableau_de_bord_id.date_actuelle.text = f"Aperçu de l'activité du {datetime.datetime.now().strftime('%d/%m/%Y')}"
@@ -350,7 +350,7 @@ class Todo(MDApp):
             # Chemin du dossier ou fichier destination
             dossier_destination = f"/storage/emulated/0/Android/data/Focusly_app/{data_base}"
 
-            copier_fichier(dossier_destination, fichier_source)
+            copier_fichier(fichier_source, dossier_destination)
         except:
             pass
         try:
@@ -359,7 +359,7 @@ class Todo(MDApp):
             # Chemin du dossier ou fichier destination
             dossier_destination2 = f"/storage/emulated/0/Android/data/Focusly_app/{data_base1}"
 
-            copier_fichier(dossier_destination2, fichier_source1)
+            copier_fichier(fichier_source1, dossier_destination2)
         except:
             pass
 # #############################
