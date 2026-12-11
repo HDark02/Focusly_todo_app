@@ -37,7 +37,7 @@ version = 0.2
 
 # (list) Application requirements
 # comma separated e.g. requirements = sqlite3,kivy
-requirements = python3,kivy==2.3.1,kivymd==1.2.0,pillow,plyer, pyjnius==1.7.0, pygame==2.6.1 
+requirements = python3,kivy==2.3.1,kivymd==1.1.1,pillow,plyer,pyjnius
 # The only good modules which are compatible with convertor right now. Other modules may not work properly on android.
 # And i also look for the rest of the modules which are compatible with convertor. If you find any, please let me know.
 # kivy==2.3.1
@@ -45,7 +45,6 @@ requirements = python3,kivy==2.3.1,kivymd==1.2.0,pillow,plyer, pyjnius==1.7.0, p
 # pillow
 # plyer
 # pygame==2.6.1
-# pyjnius==1.7.0
 # (str) Custom source folders for requirements
 # Sets custom source for any requirements with recipes
 # requirements.source.kivy = ../../kivy
@@ -62,8 +61,8 @@ orientation = portrait
 
 # (list) List of service to declare
 #services = NAME:ENTRYPOINT_TO_PY,NAME2:ENTRYPOINT2_TO_PY
-services = ServiceNotify:service.py
-#
+services = Myservice:service.py
+
 # OSX Specific
 #
 
@@ -103,7 +102,7 @@ android.presplash_color = black
 # (list) Permissions
 # (See https://python-for-android.readthedocs.io/en/latest/buildoptions/#build-options-1 for all the supported syntaxes and properties)
 #android.permissions = android.permission.INTERNET, (name=android.permission.WRITE_EXTERNAL_STORAGE;maxSdkVersion=18)
-android.permissions = READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE, POST_NOTIFICATIONS, WAKE_LOCK
+android.permissions = READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE
 # (list) features (adds uses-feature -tags to manifest)
 #android.features = android.hardware.usb.host
 android.manifest.application_attributes = android:requestLegacyExternalStorage="true"
