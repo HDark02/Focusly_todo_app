@@ -15,7 +15,7 @@ import pygame
 from pathlib import Path
 from copy_and_past_data import copier_fichier
 pygame.mixer.init()
-
+import platform
 
 from plyer import notification
 Window.keyboard_anim_args ={'d': .2, 't': 'in_out_expo'}
